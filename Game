@@ -1,0 +1,19 @@
+
+
+import random
+score = 0
+for i in range (0,5):
+    keeper = random.choice (["left", "right", "center"])
+    choice = input("Choose where you want to shoot, left, right, or center")
+    if choice != "right" and choice !="left" and choice != "center":
+        print("Not an avalable option")
+        print(" ")
+        break
+    
+    if keeper == choice:
+        print("Saved!")
+    else:
+        print("Goal!")
+        score = score + 1
+
+print("You scored " + str(score) + " goals")
